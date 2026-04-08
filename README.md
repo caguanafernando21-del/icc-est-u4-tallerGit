@@ -2,4 +2,8 @@
 ## FERNANDO CAGUANA
 MI PRIMER GIT 
 
-## CAMBIOS REALIZADOS
+# Practica del 8/abril
+Aprende a usar git
+
+comando imoortante para guardar **git commit -m "nombre de como se guardara"**
+comando para agregar **git add .**
